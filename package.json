@@ -12,7 +12,7 @@
     "d3": "^6.5.0",
     "get-video-id": "^3.1.9",
     "jquery": "3",
-    "js-cookie": "^2.2.1",
+    "js-cookie": "^3.0.7",
     "linkifyjs": "^2.1.9",
     "popper.js": "^1.16.1",
     "prop-types": "^15.7.2",
